@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="pw-grad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff7daf" />
+      <stop offset="100%" stop-color="#ffd427" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#1e1e1e" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#pw-grad)" stroke-width="2.5" stroke-opacity="0.7" />
+  <path
+    d="M18 22L28 32L18 42"
+    stroke="url(#pw-grad)"
+    stroke-width="4.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M32 42H46"
+    stroke="#ffd427"
+    stroke-width="4.5"
+    stroke-linecap="round"
+  />
+</svg>

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Roboto+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#131313;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "secondary-fixed-dim": "#ecc308", "on-tertiary-container": "#543700", "on-primary-fixed-variant": "#851a4d", "tertiary-fixed-dim": "#ffba45", "on-surface-variant": "#dbc0c6", "background": "#131313", "surface-dim": "#131313", "tertiary": "#ffba45", "tertiary-container": "#e19a00", "inverse-primary": "#a43465", "error-container": "#93000a", "inverse-on-surface": "#303030", "on-primary-fixed": "#3e001f", "surface-container-low": "#1b1b1c", "on-primary": "#640035", "outline-variant": "#554247", "surface-container-highest": "#353535", "surface-tint": "#ffb0ca", "on-error": "#690005", "secondary-fixed": "#ffe07c", "on-tertiary": "#442c00", "on-tertiary-fixed-variant": "#614000", "surface-variant": "#353535", "surface": "#131313", "on-secondary-fixed": "#231b00", "secondary": "#ffdd6b", "on-secondary-fixed-variant": "#564500", "on-surface": "#e5e2e1", "on-background": "#e5e2e1", "secondary-container": "#e9c001", "on-primary-container": "#770d43", "surface-container": "#202020", "tertiary-fixed": "#ffddb0", "primary": "#ffb0ca", "on-secondary-container": "#614f00", "outline": "#a38a91", "inverse-surface": "#e5e2e1", "on-error-container": "#ffdad6", "error": "#ffb4ab", "surface-container-lowest": "#0e0e0e", "on-secondary": "#3b2f00", "surface-bright": "#393939", "on-tertiary-fixed": "#281800", "primary-container": "#ff7daf", "primary-fixed": "#ffd9e3", "surface-container-high": "#2a2a2a", "primary-fixed-dim": "#ffb0ca" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "gutter-sm": "1rem", "space-xs": "0.25rem", "space-lg": "1.5rem", "space-md": "1rem", "margin": "3rem", "gutter": "1.5rem", "space-xl": "2.5rem", "margin-mobile": "1.25rem", "space-sm": "0.5rem" }, "fontFamily": { "label-sm": ["JetBrains Mono"], "headline-lg": ["Inter"], "body-lg": ["Inter"], "headline-xl": ["Inter"], "headline-sm": ["Inter"], "headline-lg-mobile": ["Inter"], "label-md": ["JetBrains Mono"], "label-lg": ["JetBrains Mono"], "body-sm": ["Inter"], "headline-xl-mobile": ["Inter"], "body-md": ["Inter"], "headline-md": ["Inter"], "mono-sub": ["Roboto Mono", "monospace"] }, "fontSize": { "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "500" }], "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "body-lg": ["18px", { "lineHeight": "25px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-xl": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "700" }], "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.03em", "fontWeight": "500" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500" }], "body-sm": ["13px", { "lineHeight": "18px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-xl-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-md": ["15px", { "lineHeight": "21px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }] } } } };</script></head><body class="bg-surface text-on-surface flex flex-col min-h-screen relative overflow-x-hidden"><div class="fixed inset-0 pointer-events-none z-0 overflow-hidden"><div class="absolute -top-24 -left-20 w-80 h-80 rounded-full bg-primary-container/10 blur-[100px]"></div><div class="absolute top-1/2 -right-24 w-80 h-80 rounded-full bg-secondary-container/10 blur-[120px]"></div><svg class="absolute top-28 right-6 w-10 h-10 stroke-primary/20 fill-none stroke-[1.2]" viewbox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg class="absolute bottom-36 left-4 w-12 h-12 stroke-secondary/20 fill-none stroke-[1]" viewbox="0 0 24 24"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"></path></svg><svg class="absolute top-2/3 right-10 w-8 h-8 stroke-on-surface-variant/20 fill-none stroke-[1]" viewbox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="12" x2="12" y1="8" y2="12"></line><line x1="12" x2="12.01" y1="16" y2="16"></line></svg></div><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_12px_rgba(0,0,0,0.4)]"><div class="h-16 px-margin-mobile flex items-center justify-between"><div class="flex items-center gap-space-sm min-w-0"><span class="flex items-center justify-center w-8 h-8 rounded-full bg-gradient-to-br from-primary to-secondary p-[1px]"><span class="w-full h-full rounded-full bg-surface-container-lowest flex items-center justify-center font-label-md text-label-md text-primary font-bold">PW</span></span><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-body-md font-bold tracking-tight text-on-surface truncate">PromptWars 2026</span><span class="px-space-xs py-[2px] rounded-full bg-surface-container-high text-secondary font-label-sm text-label-sm border border-secondary/20">MIT</span></div><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Generator</span></div></div><div class="flex items-center gap-space-xs"><span class="hidden xs:inline-flex items-center px-space-sm py-1 rounded-full bg-surface-container-high font-label-sm text-label-sm text-on-surface-variant border border-outline-variant/30">MIT, Moradabad</span><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary/40" src="https://lh3.googleusercontent.com/aida/ALJJyrAGIm0GzqSPB9ZyuL13AA_l2uO7vk3Pde573hFjeBX_Hs2stJ-5P8aLJqo7KcINwyKSi_yMpnQtbSObCGfLxlWok7agqQXHoV0_9m9_jtutloDdDpI0iK5kzWq0SExCAm1ahSknS2n5y_ALjI-p6_zrpRNjPzZI0h56IWthtY-yyYK0RFUG1LAWBGPizT0imh2R6LTCF9x0e-SWkD4ac15tj73FdmwSgfEFdp_jYTeNHdXf9mjFeysJ"/></div></div></header><main class="flex-1 flex flex-col relative w-full px-margin-mobile pt-16 pb-28 bg-surface z-10"><div class="flex flex-col w-full relative">
+<!-- Ambient Monoline Glyphs Background Layer -->
+<div aria-hidden="true" class="absolute inset-0 pointer-events-none overflow-hidden select-none">
+<!-- Code glyph: brackets -->
+<svg class="absolute -top-3 left-4 w-9 h-9 stroke-on-surface-variant/20 fill-none stroke-[1.2]" viewbox="0 0 24 24">
+<path d="M7 4H4v16h3M17 4h3v16h-3"></path>
+</svg>
+<!-- Code glyph: forward slashes -->
+<svg class="absolute top-16 right-5 w-7 h-7 stroke-primary/25 fill-none stroke-[1.4]" viewbox="0 0 24 24">
+<line x1="7" x2="17" y1="20" y2="4"></line>
+</svg>
+<!-- Code glyph: plus cross -->
+<svg class="absolute top-48 left-1 w-6 h-6 stroke-secondary/25 fill-none stroke-[1.5]" viewbox="0 0 24 24">
+<line x1="12" x2="12" y1="5" y2="19"></line>
+<line x1="5" x2="19" y1="12" y2="12"></line>
+</svg>
+<!-- Code glyph: semicolon -->
+<svg class="absolute top-72 right-3 w-5 h-7 stroke-primary/30 fill-none stroke-[1.4]" viewbox="0 0 16 24">
+<circle cx="8" cy="7" fill="currentColor" r="1.5"></circle>
+<path d="M8 13c0 2-1 4-2.5 5"></path>
+</svg>
+<!-- Sparkle star glyph -->
+<svg class="absolute bottom-28 left-6 w-8 h-8 stroke-secondary/20 fill-none stroke-[1.2]" viewbox="0 0 24 24">
+<path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"></path>
+</svg>
+<!-- Gear outline glyph -->
+<svg class="absolute bottom-8 right-6 w-8 h-8 stroke-on-surface-variant/20 fill-none stroke-[1.2]" viewbox="0 0 24 24">
+<circle cx="12" cy="12" r="3"></circle>
+<path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+</svg>
+</div>
+<!-- Hero Headings -->
+<div class="flex flex-col items-center text-center pt-2 pb-1 px-space-xs z-10">
+<div class="inline-flex items-center gap-space-xs px-space-md py-1 rounded-full bg-surface-container-high shadow-sm mb-space-sm">
+<span class="material-symbols-outlined text-tertiary text-[14px]">auto_awesome</span>
+<span class="font-label-sm text-label-sm text-tertiary font-medium">Prompt Engineering Summit</span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight max-w-[320px]">
+      Get your PromptWars <span class="bg-gradient-to-r from-primary-container via-primary to-secondary bg-clip-text text-transparent">certificate</span>
+</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">
+      Type your name exactly as you want it printed.
+    </p>
+</div>
+<!-- Spherical Focal Hero Display -->
+<div class="relative flex items-center justify-center w-full my-1 z-0">
+<!-- Ambient multi-color diffusion back glow -->
+<div class="absolute w-64 h-64 rounded-full bg-gradient-to-tr from-primary/30 to-secondary-container/25 blur-3xl -z-10"></div>
+<!-- Rotating subtle ring effect -->
+<div class="relative w-[240px] h-[240px] flex items-center justify-center">
+<img alt="PromptWars gradient portal sphere" class="w-full h-full object-contain filter drop-shadow-[0_12px_36px_rgba(255,125,175,0.28)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhf11lSuO8r-15V-u4mfvbPQe0x78v79f5q-hFwD7lmT8GMspT3usAtjZHNAj1N7o510aNr6dNqcH3KZuciwTagUDDtae_FwcbDc9sGyInIixOCN4q5hxpVnPUgfz4IHrefNqL6whY88tyZRFeGTVJofxfPAVTfZXkPKqICs6d9O_avIhPcDqNjJ4i9WmcXPnhKIp9q6jM8PTuzMnYI8-U_DY-1eQT3RrpmwXWK1r7CgS1a3HmGdY"/>
+<!-- Center status pill floating atop sphere -->
+<div class="absolute -top-1 right-2 px-space-sm py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-md shadow-md flex items-center gap-space-xs">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-sm text-[9px] text-on-surface tracking-wider uppercase">Live Pass</span>
+</div>
+</div>
+</div>
+<!-- Frosted Glass Interactive Card -->
+<div class="relative z-20 -mt-7 px-space-xs w-full max-w-[420px] mx-auto">
+<div class="bg-surface-container/90 backdrop-blur-xl rounded-lg p-space-lg shadow-xl shadow-surface-container-lowest/60 flex flex-col gap-space-md">
+<!-- Card Subheader Pill with Event Metadata -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px]">verified_user</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">Credential Issuer</span>
+</div>
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm">
+          PW-2026-MIT
+        </span>
+</div>
+<!-- Generator Input Form -->
+<form class="flex flex-col gap-space-sm" id="cert-form" onsubmit="return false;">
+<label class="font-label-md text-label-md text-on-surface font-medium flex items-center justify-between" for="participant-name">
+<span>Full Name</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="char-counter">0/40</span>
+</label>
+<div class="relative flex items-center">
+<span class="absolute left-4 material-symbols-outlined text-on-surface-variant text-[20px] pointer-events-none">
+            badge
+          </span>
+<input class="w-full bg-surface-container-highest text-on-surface font-body-md text-body-md pl-11 pr-10 py-3 rounded-full outline-none focus:bg-surface-bright transition-all placeholder:text-outline-variant shadow-inner" id="participant-name" maxlength="40" placeholder="e.g. Alex Morgan" type="text"/>
+<button aria-label="Clear field" class="absolute right-3.5 w-6 h-6 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface hidden transition-opacity" id="clear-btn" type="button">
+<span class="material-symbols-outlined text-[15px]">close</span>
+</button>
+</div>
+<!-- Helper / Feedback Line -->
+<div class="flex items-center justify-between min-h-[18px] px-space-xs">
+<p class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1" id="helper-msg">
+<span class="material-symbols-outlined text-[13px] text-tertiary">info</span>
+<span>Check spelling before you download</span>
+</p>
+</div>
+<!-- Interactive Generation Button -->
+<button class="relative w-full rounded-full py-3.5 px-space-lg bg-gradient-to-r from-primary via-primary-container to-secondary text-surface-container-lowest font-headline-sm text-body-md font-bold shadow-lg shadow-primary-container/20 flex items-center justify-center gap-space-xs active:scale-[0.98] transition-transform overflow-hidden cursor-pointer" id="generate-btn" type="button">
+<span class="material-symbols-outlined text-[20px]" id="btn-icon">workspace_premium</span>
+<span id="btn-text">Generate certificate</span>
+<span class="hidden material-symbols-outlined text-[20px] animate-spin" id="loading-spinner">
+            progress_activity
+          </span>
+</button>
+</form>
+<!-- Interactive Micro-Test State Simulator Pills -->
+<div class="pt-space-xs flex flex-col gap-space-xs">
+<span class="font-label-sm text-[10px] text-on-surface-variant uppercase tracking-wider text-center">
+          Test Preview States
+        </span>
+<div class="grid grid-cols-3 gap-space-xs">
+<button class="py-1 px-space-xs rounded-full bg-surface-container-high text-on-surface hover:bg-surface-bright font-label-sm text-label-sm text-center transition-colors" id="state-valid" type="button">
+            Valid Name
+          </button>
+<button class="py-1 px-space-xs rounded-full bg-surface-container-high text-error hover:bg-surface-bright font-label-sm text-label-sm text-center transition-colors" id="state-error" type="button">
+            Too Long
+          </button>
+<button class="py-1 px-space-xs rounded-full bg-surface-container-high text-secondary hover:bg-surface-bright font-label-sm text-label-sm text-center transition-colors" id="state-loading" type="button">
+            Processing
+          </button>
+</div>
+</div>
+<!-- Dynamic Certificate Preview Drawer (Appears upon Valid Generation) -->
+<div class="hidden mt-space-xs p-space-md rounded-DEFAULT bg-surface-container-lowest shadow-md flex flex-col gap-space-sm" id="preview-panel">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed"></span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Ready for Minting</span>
+</div>
+<span class="font-label-sm text-[9px] text-primary" id="cert-id-tag">ID: #PW-8942-MIT</span>
+</div>
+<div class="p-space-sm rounded-DEFAULT bg-surface-container flex items-center justify-between">
+<div class="flex flex-col min-w-0 pr-space-xs">
+<span class="font-label-sm text-[10px] text-on-surface-variant">Recipient Record</span>
+<span class="font-headline-sm text-body-md text-on-surface truncate" id="preview-name-display">Alex Morgan</span>
+</div>
+<span class="px-space-sm py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">download</span>
+            PDF
+          </span>
+</div>
+</div>
+</div>
+</div>
+<!-- Trust Badges & Track Metadata Mosaic -->
+<div class="mt-space-lg mb-space-sm px-space-xs grid grid-cols-2 gap-space-sm max-w-[420px] mx-auto w-full">
+<div class="p-space-md rounded-DEFAULT bg-surface-container-low shadow-sm flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md font-bold text-on-surface">Cryptographic</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Tamper-proof hash via SHA-256</span>
+</div>
+</div>
+<div class="p-space-md rounded-DEFAULT bg-surface-container-low shadow-sm flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[18px]">share</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md font-bold text-on-surface">Instant Export</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Direct add to LinkedIn &amp; Vault</span>
+</div>
+</div>
+</div>
+<!-- Footer Micro Note -->
+<div class="pt-space-xs pb-space-sm text-center">
+<p class="font-label-sm text-label-sm text-on-surface-variant">
+      Computer Science Sub Society • MIT Moradabad Chapter
+    </p>
+</div>
+</div>
+<script>
+  (function initPromptWarsCertificateGenerator() {
+    const input = document.getElementById('participant-name');
+    const clearBtn = document.getElementById('clear-btn');
+    const counter = document.getElementById('char-counter');
+    const helperMsg = document.getElementById('helper-msg');
+    const generateBtn = document.getElementById('generate-btn');
+    const btnText = document.getElementById('btn-text');
+    const btnIcon = document.getElementById('btn-icon');
+    const spinner = document.getElementById('loading-spinner');
+    const previewPanel = document.getElementById('preview-panel');
+    const previewNameDisplay = document.getElementById('preview-name-display');
+
+    // State Simulators
+    const stateValidBtn = document.getElementById('state-valid');
+    const stateErrorBtn = document.getElementById('state-error');
+    const stateLoadingBtn = document.getElementById('state-loading');
+
+    function updateStateUI() {
+      const val = input.value;
+      counter.textContent = `${val.length}/40`;
+
+      if (val.length > 0) {
+        clearBtn.classList.remove('hidden');
+      } else {
+        clearBtn.classList.add('hidden');
+      }
+
+      if (val.length > 30) {
+        helperMsg.innerHTML = '<span class="material-symbols-outlined text-[13px] text-error">warning</span><span class="text-error">Name is approaching print limit!</span>';
+      } else if (val.length > 0) {
+        helperMsg.innerHTML = '<span class="material-symbols-outlined text-[13px] text-secondary">check_circle</span><span class="text-secondary">Looks solid. Ready to generate.</span>';
+      } else {
+        helperMsg.innerHTML = '<span class="material-symbols-outlined text-[13px] text-tertiary">info</span><span>Check spelling before you download</span>';
+      }
+    }
+
+    input.addEventListener('input', updateStateUI);
+
+    clearBtn.addEventListener('click', () => {
+      input.value = '';
+      previewPanel.classList.add('hidden');
+      updateStateUI();
+      input.focus();
+    });
+
+    function setGenerating(isGenerating) {
+      if (isGenerating) {
+        generateBtn.disabled = true;
+        btnIcon.classList.add('hidden');
+        spinner.classList.remove('hidden');
+        btnText.textContent = 'Minting Certificate...';
+      } else {
+        generateBtn.disabled = false;
+        btnIcon.classList.remove('hidden');
+        spinner.classList.add('hidden');
+        btnText.textContent = 'Generate certificate';
+      }
+    }
+
+    generateBtn.addEventListener('click', () => {
+      const val = input.value.trim();
+      if (!val) {
+        helperMsg.innerHTML = '<span class="material-symbols-outlined text-[13px] text-error">error</span><span class="text-error">Please enter your full name first.</span>';
+        input.focus();
+        return;
+      }
+
+      setGenerating(true);
+      setTimeout(() => {
+        setGenerating(false);
+        previewNameDisplay.textContent = val;
+        previewPanel.classList.remove('hidden');
+        helperMsg.innerHTML = '<span class="material-symbols-outlined text-[13px] text-primary">celebration</span><span class="text-primary font-bold">Certificate successfully compiled!</span>';
+      }, 900);
+    });
+
+    // Mock Presets for Quick Testing & Demonstration
+    stateValidBtn.addEventListener('click', () => {
+      input.value = 'Dr. Priya Sharma';
+      updateStateUI();
+      previewPanel.classList.add('hidden');
+    });
+
+    stateErrorBtn.addEventListener('click', () => {
+      input.value = 'Prof. Alexander Bartholomew Constantine III of Moradabad Campus';
+      updateStateUI();
+      helperMsg.innerHTML = '<span class="material-symbols-outlined text-[13px] text-error">error</span><span class="text-error">Name exceeds single-line certificate limit.</span>';
+      previewPanel.classList.add('hidden');
+    });
+
+    stateLoadingBtn.addEventListener('click', () => {
+      input.value = 'Arjun Verma';
+      updateStateUI();
+      setGenerating(true);
+      setTimeout(() => {
+        setGenerating(false);
+        previewNameDisplay.textContent = 'Arjun Verma';
+        previewPanel.classList.remove('hidden');
+      }, 1400);
+    });
+  })();
+</script></main><footer class="fixed bottom-16 inset-x-0 z-40 py-1 bg-surface-container-lowest/90 backdrop-blur-md flex items-center justify-center"><p class="font-mono-sub text-[10px] text-on-surface-variant/80 tracking-wide">Organised by CSSS, MIT Moradabad</p></footer><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/85 backdrop-blur-xl shadow-[0_-4px_16px_rgba(0,0,0,0.5)]" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-16 px-space-xs"><a aria-current="page" class="flex flex-col items-center justify-center gap-[2px] min-w-[44px] min-h-[44px] transition-colors text-primary font-bold" data-path="generator" href="#"><span class="material-symbols-outlined text-[22px]">workspace_premium</span><span class="font-label-sm text-[10px]">Generate</span></a><a class="flex flex-col items-center justify-center gap-[2px] min-w-[44px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface" data-path="verify" href="#"><span class="material-symbols-outlined text-[22px]">verified</span><span class="font-label-sm text-[10px]">Verify</span></a><a class="flex flex-col items-center justify-center gap-[2px] min-w-[44px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface" data-path="gallery" href="#"><span class="material-symbols-outlined text-[22px]">military_tech</span><span class="font-label-sm text-[10px]">Awards</span></a><a class="flex flex-col items-center justify-center gap-[2px] min-w-[44px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface" data-path="my-certificates" href="#"><span class="material-symbols-outlined text-[22px]">folder_shared</span><span class="font-label-sm text-[10px]">Vault</span></a></div></nav></body></html>
